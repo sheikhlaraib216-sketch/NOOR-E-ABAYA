@@ -1,0 +1,1748 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOORÉ ABAYA | Elegance in Every Thread</title>
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Luxury Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0F0F0F',
+                        charcoal: '#1A1A1A',
+                        champagne: '#C5A059',
+                        champagneLight: '#DFC38A',
+                        ivory: '#FAF8F5',
+                        beige: '#EFECE6',
+                        taupe: '#8A8175'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 40px -15px rgba(15, 15, 15, 0.08)',
+                        'gold': '0 10px 25px -5px rgba(197, 160, 89, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar & Luxury Refinements */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a88542;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #DFC38A 50%, #C5A059 100%);
+        }
+
+        .product-card-img {
+            transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .product-card:hover .product-card-img {
+            transform: scale(1.06);
+        }
+
+        .collection-card-img {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .collection-card:hover .collection-card-img {
+            transform: scale(1.08);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .luxury-pattern {
+            background-image: radial-gradient(#C5A059 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-obsidian font-sans antialiased selection:bg-champagne selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-obsidian text-ivory text-xs tracking-[0.2em] uppercase py-2.5 px-4 text-center border-b border-champagne/20">
+        <span>Complimentary Nationwide Delivery on Orders Above PKR 15,000 &nbsp;|&nbsp; Elegance in Every Thread</span>
+    </div>
+
+    <!-- 1. HEADER & NAVIGATION -->
+    <header id="navbar" class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-beige transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 md:h-24">
+                
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-obsidian hover:text-champagne p-2 focus:outline-none" aria-label="Open Menu">
+                        <i class="fa-solid fa-bars-staggered text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- Brand Logo -->
+                <div class="flex-shrink-0 flex flex-col items-center md:items-start">
+                    <a href="#home" class="group flex flex-col items-center md:items-start">
+                        <span class="font-serif text-2xl sm:text-3xl md:text-4xl font-semibold tracking-[0.18em] text-obsidian group-hover:text-champagne transition-colors">
+                            NOORÉ ABAYA
+                        </span>
+                        <span class="text-[9px] sm:text-[10px] tracking-[0.35em] uppercase text-champagne font-medium -mt-1">
+                            Elegance in Every Thread
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8 lg:space-x-10 items-center">
+                    <a href="#home" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-obsidian hover:text-champagne transition-colors">Home</a>
+                    <a href="#collections" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-obsidian hover:text-champagne transition-colors">Collections</a>
+                    <a href="#products" onclick="filterByCategory('New Arrivals')" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-obsidian hover:text-champagne transition-colors">New Arrivals</a>
+                    <a href="#about" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-obsidian hover:text-champagne transition-colors">About Us</a>
+                    <a href="#contact" class="nav-link text-xs uppercase tracking-[0.18em] font-medium text-obsidian hover:text-champagne transition-colors">Contact</a>
+                </nav>
+
+                <!-- Action Icons -->
+                <div class="flex items-center space-x-4 sm:space-x-6">
+                    <!-- Search Toggle -->
+                    <button id="search-toggle-btn" class="text-obsidian hover:text-champagne transition-colors p-1.5" aria-label="Search Products">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <!-- Wishlist Counter -->
+                    <button id="wishlist-view-btn" class="relative text-obsidian hover:text-champagne transition-colors p-1.5" aria-label="Wishlist">
+                        <i class="fa-regular fa-heart text-lg"></i>
+                        <span id="wishlist-count" class="absolute -top-1 -right-1.5 bg-champagne text-white text-[10px] font-semibold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Shopping Cart Icon -->
+                    <button id="cart-toggle-btn" class="relative text-obsidian hover:text-champagne transition-colors p-1.5" aria-label="Shopping Cart">
+                        <i class="fa-solid fa-bag-shopping text-lg"></i>
+                        <span id="cart-count" class="absolute -top-1 -right-1.5 bg-obsidian text-champagne border border-champagne text-[10px] font-semibold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Expandable Search Bar -->
+        <div id="search-bar-container" class="hidden bg-beige/90 border-t border-champagne/20 py-4 px-4 transition-all">
+            <div class="max-w-3xl mx-auto relative flex items-center">
+                <i class="fa-solid fa-magnifying-glass text-taupe absolute left-4"></i>
+                <input type="text" id="search-input" placeholder="Search for Noor Classic, Royal Pearl, Embroidered Abayas..." 
+                    class="w-full bg-ivory border border-champagne/40 rounded-full py-2.5 pl-12 pr-24 text-sm focus:outline-none focus:border-champagne">
+                <button id="clear-search-btn" class="hidden absolute right-12 text-xs text-taupe hover:text-obsidian uppercase tracking-wider">Clear</button>
+                <button id="close-search-btn" class="absolute right-4 text-obsidian hover:text-champagne">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory border-t border-beige px-6 py-6 space-y-4 shadow-xl">
+            <a href="#home" class="mobile-nav-link block text-sm uppercase tracking-[0.2em] py-2 border-b border-beige text-obsidian hover:text-champagne">Home</a>
+            <a href="#collections" class="mobile-nav-link block text-sm uppercase tracking-[0.2em] py-2 border-b border-beige text-obsidian hover:text-champagne">Collections</a>
+            <a href="#products" onclick="filterByCategory('New Arrivals')" class="mobile-nav-link block text-sm uppercase tracking-[0.2em] py-2 border-b border-beige text-obsidian hover:text-champagne">New Arrivals</a>
+            <a href="#about" class="mobile-nav-link block text-sm uppercase tracking-[0.2em] py-2 border-b border-beige text-obsidian hover:text-champagne">About Us</a>
+            <a href="#contact" class="mobile-nav-link block text-sm uppercase tracking-[0.2em] py-2 text-obsidian hover:text-champagne">Contact</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Authentic Hijab & Abaya Modest Fashion Portrait) -->
+    <section id="home" class="relative min-h-[88vh] flex items-center bg-obsidian overflow-hidden">
+        <!-- Hero Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/7249194/pexels-photo-7249194.jpeg?auto=compress&cs=tinysrgb&w=1920" 
+                 alt="Pakistani Luxury Modest Fashion Abaya & Hijab" 
+                 class="w-full h-full object-cover object-top opacity-70 scale-105 transition-transform duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/60 to-transparent"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+            <div class="max-w-2xl animate-fade-in">
+                <div class="inline-flex items-center space-x-3 mb-6">
+                    <span class="h-[1px] w-10 bg-champagne"></span>
+                    <span class="text-champagne text-xs uppercase tracking-[0.35em] font-medium">Haute Modest Couture • Pakistan</span>
+                </div>
+                
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl text-ivory font-normal leading-[1.1] mb-6">
+                    Discover the Beauty of <span class="italic text-champagneLight">Modest Fashion.</span>
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-beige/90 font-light tracking-wide mb-4">
+                    Timeless Elegance. Modern Modesty.
+                </p>
+                
+                <p class="text-sm sm:text-base text-beige/75 font-light leading-relaxed mb-10 max-w-lg">
+                    Handcrafted in Pakistan using breathable Korean Nida, pure silk organza, and delicate artisan hand-embroidery tailored for the modern woman of grace.
+                </p>
+
+                <div class="flex flex-wrap gap-4 sm:gap-6">
+                    <a href="#products" class="gold-gradient text-obsidian font-semibold text-xs uppercase tracking-[0.22em] px-8 py-4 rounded-sm shadow-gold hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+                        Shop Now
+                    </a>
+                    <a href="#collections" class="border border-ivory/60 text-ivory hover:border-champagne hover:text-champagne text-xs uppercase tracking-[0.22em] px-8 py-4 rounded-sm transition-all backdrop-blur-sm">
+                        Explore Collection
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Scroll Indicator -->
+        <div class="hidden md:flex flex-col items-center absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-ivory/60">
+            <span class="text-[10px] uppercase tracking-[0.3em] mb-2">Scroll</span>
+            <div class="w-[1px] h-10 bg-gradient-to-b from-champagne to-transparent"></div>
+        </div>
+    </section>
+
+    <!-- 3. SHOP BY COLLECTION -->
+    <section id="collections" class="py-20 lg:py-28 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.3em] font-semibold">Curated Aesthetics</span>
+                <h2 class="font-serif text-3xl sm:text-5xl text-obsidian mt-3 mb-4">Shop by Collection</h2>
+                <div class="w-16 h-[1px] bg-champagne mx-auto mb-4"></div>
+                <p class="text-taupe text-sm sm:text-base font-light">
+                    Explore our signature Pakistani abaya silhouettes crafted for everyday poise and grand celebrations.
+                </p>
+            </div>
+
+            <!-- 6 Collection Cards Grid (Authentic Hijab & Abaya Imagery) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Collection 1: Classic Black Abayas -->
+                <div onclick="filterByCategory('Classic Black Abayas')" class="collection-card group relative h-96 rounded-xl overflow-hidden cursor-pointer shadow-luxury bg-obsidian">
+                    <img src="https://images.pexels.com/photos/6968273/pexels-photo-6968273.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Classic Black Abayas" class="collection-card-img w-full h-full object-cover object-top opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-7 flex flex-col justify-end">
+                        <span class="text-champagne text-[10px] uppercase tracking-[0.25em] mb-1">Timeless Staples</span>
+                        <h3 class="font-serif text-2xl text-ivory mb-2">Classic Black Abayas</h3>
+                        <span class="inline-flex items-center text-xs text-beige/80 uppercase tracking-widest group-hover:text-champagne transition-colors">
+                            Explore <i class="fa-solid fa-arrow-right ml-2 text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Collection 2: Luxury Embroidered Abayas -->
+                <div onclick="filterByCategory('Luxury Embroidered Abayas')" class="collection-card group relative h-96 rounded-xl overflow-hidden cursor-pointer shadow-luxury bg-obsidian">
+                    <img src="https://images.pexels.com/photos/7249181/pexels-photo-7249181.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Luxury Embroidered Abayas" class="collection-card-img w-full h-full object-cover object-top opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-7 flex flex-col justify-end">
+                        <span class="text-champagne text-[10px] uppercase tracking-[0.25em] mb-1">Artisan Craft</span>
+                        <h3 class="font-serif text-2xl text-ivory mb-2">Luxury Embroidered Abayas</h3>
+                        <span class="inline-flex items-center text-xs text-beige/80 uppercase tracking-widest group-hover:text-champagne transition-colors">
+                            Explore <i class="fa-solid fa-arrow-right ml-2 text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Collection 3: Open Front Abayas -->
+                <div onclick="filterByCategory('Open Front Abayas')" class="collection-card group relative h-96 rounded-xl overflow-hidden cursor-pointer shadow-luxury bg-obsidian">
+                    <img src="https://images.pexels.com/photos/6968295/pexels-photo-6968295.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Open Front Abayas" class="collection-card-img w-full h-full object-cover object-top opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-7 flex flex-col justify-end">
+                        <span class="text-champagne text-[10px] uppercase tracking-[0.25em] mb-1">Effortless Layering</span>
+                        <h3 class="font-serif text-2xl text-ivory mb-2">Open Front Abayas</h3>
+                        <span class="inline-flex items-center text-xs text-beige/80 uppercase tracking-widest group-hover:text-champagne transition-colors">
+                            Explore <i class="fa-solid fa-arrow-right ml-2 text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Collection 4: Everyday Abayas -->
+                <div onclick="filterByCategory('Everyday Abayas')" class="collection-card group relative h-96 rounded-xl overflow-hidden cursor-pointer shadow-luxury bg-obsidian">
+                    <img src="https://images.pexels.com/photos/6311613/pexels-photo-6311613.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Everyday Abayas" class="collection-card-img w-full h-full object-cover object-top opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-7 flex flex-col justify-end">
+                        <span class="text-champagne text-[10px] uppercase tracking-[0.25em] mb-1">Breathable Comfort</span>
+                        <h3 class="font-serif text-2xl text-ivory mb-2">Everyday Abayas</h3>
+                        <span class="inline-flex items-center text-xs text-beige/80 uppercase tracking-widest group-hover:text-champagne transition-colors">
+                            Explore <i class="fa-solid fa-arrow-right ml-2 text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Collection 5: Premium Occasion Wear -->
+                <div onclick="filterByCategory('Premium Occasion Wear')" class="collection-card group relative h-96 rounded-xl overflow-hidden cursor-pointer shadow-luxury bg-obsidian">
+                    <img src="https://images.pexels.com/photos/7249190/pexels-photo-7249190.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Premium Occasion Wear" class="collection-card-img w-full h-full object-cover object-top opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-7 flex flex-col justify-end">
+                        <span class="text-champagne text-[10px] uppercase tracking-[0.25em] mb-1">Evening & Festive</span>
+                        <h3 class="font-serif text-2xl text-ivory mb-2">Premium Occasion Wear</h3>
+                        <span class="inline-flex items-center text-xs text-beige/80 uppercase tracking-widest group-hover:text-champagne transition-colors">
+                            Explore <i class="fa-solid fa-arrow-right ml-2 text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Collection 6: New Arrivals -->
+                <div onclick="filterByCategory('New Arrivals')" class="collection-card group relative h-96 rounded-xl overflow-hidden cursor-pointer shadow-luxury bg-obsidian">
+                    <img src="https://images.pexels.com/photos/7249210/pexels-photo-7249210.jpeg?auto=compress&cs=tinysrgb&w=800" alt="New Arrivals" class="collection-card-img w-full h-full object-cover object-top opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-7 flex flex-col justify-end">
+                        <span class="text-champagne text-[10px] uppercase tracking-[0.25em] mb-1">Season 2026 Edit</span>
+                        <h3 class="font-serif text-2xl text-ivory mb-2">New Arrivals</h3>
+                        <span class="inline-flex items-center text-xs text-beige/80 uppercase tracking-widest group-hover:text-champagne transition-colors">
+                            Explore <i class="fa-solid fa-arrow-right ml-2 text-[10px] transform group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FEATURED PRODUCTS -->
+    <section id="products" class="py-20 lg:py-28 bg-beige/60 border-y border-champagne/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header & Filter Tabs -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-champagne text-xs uppercase tracking-[0.3em] font-semibold">Signature Pieces</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl text-obsidian mt-2">Featured Creations</h2>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div id="category-filters" class="flex flex-wrap gap-2">
+                    <button onclick="filterByCategory('All')" class="filter-pill active-pill bg-obsidian text-ivory text-xs uppercase tracking-wider px-4 py-2 rounded-full transition-all">All</button>
+                    <button onclick="filterByCategory('Classic Black Abayas')" class="filter-pill bg-ivory text-obsidian hover:bg-champagne hover:text-white text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-champagne/30 transition-all">Classic Black</button>
+                    <button onclick="filterByCategory('Luxury Embroidered Abayas')" class="filter-pill bg-ivory text-obsidian hover:bg-champagne hover:text-white text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-champagne/30 transition-all">Embroidered</button>
+                    <button onclick="filterByCategory('Open Front Abayas')" class="filter-pill bg-ivory text-obsidian hover:bg-champagne hover:text-white text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-champagne/30 transition-all">Open Front</button>
+                    <button onclick="filterByCategory('New Arrivals')" class="filter-pill bg-ivory text-obsidian hover:bg-champagne hover:text-white text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-champagne/30 transition-all">New Arrivals</button>
+                </div>
+            </div>
+
+            <!-- Search / Active Filter Indicator -->
+            <div id="filter-status-bar" class="hidden mb-8 flex items-center justify-between bg-ivory px-5 py-3 rounded-lg border border-champagne/30">
+                <p id="filter-status-text" class="text-sm text-obsidian"></p>
+                <button onclick="resetFilters()" class="text-xs uppercase tracking-widest text-champagne font-semibold hover:underline">Show All Abayas</button>
+            </div>
+
+            <!-- Products Grid (Populated via JS) -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Cards Injected Dynamically -->
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="no-products-found" class="hidden text-center py-16">
+                <i class="fa-regular fa-compass text-4xl text-champagne mb-4"></i>
+                <h3 class="font-serif text-2xl text-obsidian mb-2">No Abayas Found</h3>
+                <p class="text-taupe text-sm mb-6">We couldn't find any creations matching your current search or filter.</p>
+                <button onclick="resetFilters()" class="bg-obsidian text-ivory text-xs uppercase tracking-widest px-6 py-3 rounded-sm hover:bg-champagne transition-colors">
+                    View Full Collection
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ABOUT US -->
+    <section id="about" class="py-20 lg:py-28 bg-ivory overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <!-- Left Image Collage -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-xl overflow-hidden shadow-luxury aspect-[4/5] max-w-md mx-auto lg:mx-0">
+                        <img src="https://images.pexels.com/photos/7249184/pexels-photo-7249184.jpeg?auto=compress&cs=tinysrgb&w=900" 
+                             alt="NOORÉ ABAYA Pakistani Modest Craftsmanship" 
+                             class="w-full h-full object-cover object-top">
+                    </div>
+                    <!-- Floating Gold Quote Card -->
+                    <div class="hidden sm:block absolute -bottom-8 -right-4 lg:right-4 bg-obsidian text-ivory p-8 rounded-xl shadow-2xl max-w-xs border border-champagne/30">
+                        <p class="font-serif italic text-xl text-champagneLight leading-relaxed mb-3">
+                            “Modesty is not about hiding; it is about revealing dignity, poise, and timeless grace.”
+                        </p>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-beige/70">— House of Nooré</span>
+                    </div>
+                </div>
+
+                <!-- Right Brand Story -->
+                <div class="lg:col-span-6">
+                    <span class="text-champagne text-xs uppercase tracking-[0.3em] font-semibold">Our Heritage & Philosophy</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl text-obsidian mt-3 mb-6 leading-tight">
+                        Redefining Modest Couture in Pakistan
+                    </h2>
+                    <div class="w-16 h-[1px] bg-champagne mb-6"></div>
+                    
+                    <div class="space-y-5 text-taupe text-sm sm:text-base font-light leading-relaxed">
+                        <p>
+                            Born in the heart of Pakistan’s rich textile heritage, <strong class="text-obsidian font-medium">NOORÉ ABAYA</strong> was founded with a singular vision: to elevate modest fashion into an art form of quiet luxury and refined sophistication.
+                        </p>
+                        <p>
+                            Every abaya in our atelier is thoughtfully designed for the contemporary Pakistani woman who values both effortless comfort and regal presence. We source ultra-soft, breathable Korean Nida, lustrous pure silk crepe, and featherlight chiffon—ensuring an immaculate drape that moves gracefully with every step.
+                        </p>
+                        <p>
+                            From minimalist jet-black silhouettes to intricate zardozi and pearl hand-embellishments crafted by master Pakistani artisans, <strong class="text-obsidian font-medium">NOORÉ ABAYA</strong> embodies our enduring promise: <em>Elegance in Every Thread.</em>
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-6 mt-10 pt-8 border-t border-beige">
+                        <div>
+                            <span class="font-serif text-3xl sm:text-4xl text-champagne font-semibold">100%</span>
+                            <p class="text-xs uppercase tracking-wider text-obsidian mt-1">Premium Fabrics</p>
+                        </div>
+                        <div>
+                            <span class="font-serif text-3xl sm:text-4xl text-champagne font-semibold">15k+</span>
+                            <p class="text-xs uppercase tracking-wider text-obsidian mt-1">Happy Clients</p>
+                        </div>
+                        <div>
+                            <span class="font-serif text-3xl sm:text-4xl text-champagne font-semibold">Hand</span>
+                            <p class="text-xs uppercase tracking-wider text-obsidian mt-1">Finished Details</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. WHY CHOOSE US -->
+    <section class="py-20 bg-obsidian text-ivory relative luxury-pattern">
+        <div class="absolute inset-0 bg-obsidian/95"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.3em] font-semibold">The Nooré Standard</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-ivory mt-3">Why Choose NOORÉ ABAYA</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Feature 1 -->
+                <div class="bg-charcoal/80 border border-champagne/20 p-6 rounded-xl text-center hover:border-champagne transition-all group">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-champagne/10 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-obsidian transition-colors">
+                        <i class="fa-solid fa-feather-pointed text-lg"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-ivory mb-2">Premium Quality Fabric</h3>
+                    <p class="text-xs text-beige/70 leading-relaxed font-light">Imported Korean Nida, soft georgette, and pure silk blends curated for year-round breathability.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-charcoal/80 border border-champagne/20 p-6 rounded-xl text-center hover:border-champagne transition-all group">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-champagne/10 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-obsidian transition-colors">
+                        <i class="fa-solid fa-crown text-lg"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-ivory mb-2">Elegant Designs</h3>
+                    <p class="text-xs text-beige/70 leading-relaxed font-light">Timeless cuts blended with modern modesty and delicate artisan embroidery.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-charcoal/80 border border-champagne/20 p-6 rounded-xl text-center hover:border-champagne transition-all group">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-champagne/10 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-obsidian transition-colors">
+                        <i class="fa-solid fa-ruler-combined text-lg"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-ivory mb-2">Comfortable Fit</h3>
+                    <p class="text-xs text-beige/70 leading-relaxed font-light">Precision tailoring across S, M, L, and XL ensuring flattering flow and unrestricted ease.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-charcoal/80 border border-champagne/20 p-6 rounded-xl text-center hover:border-champagne transition-all group">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-champagne/10 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-obsidian transition-colors">
+                        <i class="fa-solid fa-gem text-lg"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-ivory mb-2">Affordable Luxury</h3>
+                    <p class="text-xs text-beige/70 leading-relaxed font-light">Boutique couture craftsmanship offered directly to you at honest, accessible PKR pricing.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="bg-charcoal/80 border border-champagne/20 p-6 rounded-xl text-center hover:border-champagne transition-all group sm:col-span-2 lg:col-span-1">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-champagne/10 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-obsidian transition-colors">
+                        <i class="fa-solid fa-award text-lg"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-ivory mb-2">Customer Satisfaction</h3>
+                    <p class="text-xs text-beige/70 leading-relaxed font-light">Hassle-free exchanges, Cash on Delivery across Pakistan, and dedicated styling support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CUSTOMER REVIEWS -->
+    <section class="py-20 lg:py-24 bg-beige/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.3em] font-semibold">Client Love</span>
+                <h2 class="font-serif text-3xl sm:text-5xl text-obsidian mt-3">Words of Grace</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-ivory p-8 rounded-xl shadow-luxury border border-champagne/20 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-champagne text-xs space-x-1 mb-5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="font-serif italic text-xl text-obsidian leading-relaxed mb-6">
+                            “The Royal Pearl Abaya exceeded every expectation. The Korean Nida fabric feels like pure silk against the skin, and the pearl detailing on the cuffs is remarkably refined.”
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-beige">
+                        <div class="w-10 h-10 rounded-full bg-obsidian text-champagne font-serif flex items-center justify-center text-lg">A</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-obsidian">Ayesha Tariq</h4>
+                            <span class="text-xs text-taupe">Lahore, Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-ivory p-8 rounded-xl shadow-luxury border border-champagne/20 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-champagne text-xs space-x-1 mb-5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="font-serif italic text-xl text-obsidian leading-relaxed mb-6">
+                            “I ordered the Noor Classic Black Abaya for daily university wear and the Moonlight Embroidered one for Eid. Both fit like they were custom-stitched for me. Truly unmatched quality!”
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-beige">
+                        <div class="w-10 h-10 rounded-full bg-obsidian text-champagne font-serif flex items-center justify-center text-lg">Z</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-obsidian">Zainab Mahmood</h4>
+                            <span class="text-xs text-taupe">Islamabad, Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-ivory p-8 rounded-xl shadow-luxury border border-champagne/20 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-champagne text-xs space-x-1 mb-5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="font-serif italic text-xl text-obsidian leading-relaxed mb-6">
+                            “Packaging felt like unboxing a couture piece. Fast Cash on Delivery to Karachi and the Zara Luxury Open Abaya drapes so effortlessly. My go-to Pakistani modest brand now.”
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-beige">
+                        <div class="w-10 h-10 rounded-full bg-obsidian text-champagne font-serif flex items-center justify-center text-lg">M</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-obsidian">Mahnoor Siddiqui</h4>
+                            <span class="text-xs text-taupe">Karachi, Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. NEWSLETTER -->
+    <section class="py-16 bg-obsidian text-ivory border-y border-champagne/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-champagne text-xs uppercase tracking-[0.3em]">Private Access</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-ivory mt-2 mb-3">Join the House of Nooré</h2>
+            <p class="text-beige/75 text-sm font-light max-w-lg mx-auto mb-8">
+                Subscribe to receive early access to limited couture drops, seasonal lookbooks, and exclusive privileges.
+            </p>
+
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                <input type="email" id="newsletter-email" required placeholder="Enter your email address..." 
+                    class="flex-1 bg-charcoal border border-champagne/40 text-ivory placeholder-beige/40 px-5 py-3.5 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                <button type="submit" class="gold-gradient text-obsidian font-semibold text-xs uppercase tracking-[0.2em] px-8 py-3.5 rounded-sm hover:opacity-95 transition-opacity">
+                    Subscribe
+                </button>
+            </form>
+            <p id="newsletter-message" class="hidden mt-4 text-sm text-champagneLight font-medium">
+                <i class="fa-solid fa-circle-check mr-2"></i>Thank you for joining NOORÉ ABAYA. Welcome to timeless elegance.
+            </p>
+        </div>
+    </section>
+
+    <!-- 12. CONTACT SECTION -->
+    <section id="contact" class="py-20 lg:py-28 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Contact Info -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-champagne text-xs uppercase tracking-[0.3em] font-semibold">Concierge & Inquiries</span>
+                        <h2 class="font-serif text-3xl sm:text-5xl text-obsidian mt-3 mb-6">Get in Touch</h2>
+                        <p class="text-taupe text-sm sm:text-base font-light leading-relaxed mb-8">
+                            Have a question regarding custom sizing, fabric care, or bridal/festive orders? Our dedicated client concierge is delighted to assist you.
+                        </p>
+
+                        <div class="space-y-5 mb-10">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-beige flex items-center justify-center text-champagne flex-shrink-0">
+                                    <i class="fa-regular fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-widest text-obsidian font-semibold">Email Concierge</h4>
+                                    <p class="text-sm text-taupe mt-0.5">concierge@nooreabaya.pk</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-beige flex items-center justify-center text-champagne flex-shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-widest text-obsidian font-semibold">Flagship Atelier</h4>
+                                    <p class="text-sm text-taupe mt-0.5">MM Alam Road, Gulberg III, Lahore, Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp & Social Buttons -->
+                    <div class="space-y-4">
+                        <a href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20NOOR%C3%89%20ABAYA%2C%20I%20would%20like%20to%20inquire%20about%20your%20collection." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center w-full sm:w-auto bg-[#1E3A2F] hover:bg-[#162c23] text-ivory text-xs uppercase tracking-[0.2em] px-7 py-4 rounded-sm transition-colors shadow-md">
+                            <i class="fa-brands fa-whatsapp text-lg mr-3 text-[#4ADE80]"></i>
+                            Chat on WhatsApp
+                        </a>
+
+                        <div class="flex items-center space-x-4 pt-2">
+                            <a href="#instagram-placeholder" onclick="showToast('Opening NOORÉ ABAYA Official Instagram')" class="inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-obsidian hover:text-champagne transition-colors border border-beige px-4 py-2.5 rounded-sm">
+                                <i class="fa-brands fa-instagram text-base text-champagne"></i>
+                                <span>@nooreabaya.pk</span>
+                            </a>
+                            <a href="#facebook-placeholder" onclick="showToast('Opening NOORÉ ABAYA Official Facebook')" class="inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-obsidian hover:text-champagne transition-colors border border-beige px-4 py-2.5 rounded-sm">
+                                <i class="fa-brands fa-facebook-f text-base text-champagne"></i>
+                                <span>NOORÉ ABAYA</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:col-span-7 bg-beige/60 p-8 sm:p-10 rounded-xl border border-champagne/20">
+                    <h3 class="font-serif text-2xl text-obsidian mb-6">Send Us a Message</h3>
+                    <form id="contact-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-obsidian mb-2">Your Name *</label>
+                                <input type="text" required placeholder="e.g. Fatima Khan" class="w-full bg-ivory border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-obsidian mb-2">Email Address *</label>
+                                <input type="email" required placeholder="name@example.com" class="w-full bg-ivory border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-obsidian mb-2">Subject</label>
+                            <input type="text" placeholder="Sizing Inquiry / Custom Order / General" class="w-full bg-ivory border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-obsidian mb-2">Message *</label>
+                            <textarea rows="4" required placeholder="How may our styling team assist you?" class="w-full bg-ivory border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne"></textarea>
+                        </div>
+                        <button type="submit" class="bg-obsidian text-ivory hover:bg-champagne hover:text-obsidian text-xs uppercase tracking-[0.22em] font-semibold px-8 py-4 rounded-sm transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                    <div id="contact-success" class="hidden mt-5 p-4 bg-ivory border-l-4 border-champagne text-sm text-obsidian">
+                        Thank you for reaching out to NOORÉ ABAYA. Our concierge will respond within 24 hours.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. FOOTER -->
+    <footer class="bg-obsidian text-ivory pt-16 pb-10 border-t border-champagne/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-charcoal">
+                <!-- Brand Col -->
+                <div class="lg:col-span-1">
+                    <a href="#home" class="inline-block mb-4">
+                        <span class="font-serif text-2xl tracking-[0.18em] text-ivory block">NOORÉ ABAYA</span>
+                        <span class="text-[9px] tracking-[0.3em] uppercase text-champagne block">Elegance in Every Thread</span>
+                    </a>
+                    <p class="text-xs text-beige/65 leading-relaxed font-light mb-6">
+                        Luxury Pakistani modest fashion house dedicated to timeless silhouettes, breathable couture fabrics, and effortless poise.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#instagram-placeholder" onclick="showToast('Instagram: @nooreabaya.pk')" class="w-9 h-9 rounded-full border border-champagne/30 flex items-center justify-center text-champagne hover:bg-champagne hover:text-obsidian transition-colors" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#facebook-placeholder" onclick="showToast('Facebook: NOORÉ ABAYA')" class="w-9 h-9 rounded-full border border-champagne/30 flex items-center justify-center text-champagne hover:bg-champagne hover:text-obsidian transition-colors" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full border border-champagne/30 flex items-center justify-center text-champagne hover:bg-champagne hover:text-obsidian transition-colors" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#pinterest-placeholder" onclick="showToast('Pinterest: NOORÉ ABAYA Lookbook')" class="w-9 h-9 rounded-full border border-champagne/30 flex items-center justify-center text-champagne hover:bg-champagne hover:text-obsidian transition-colors" aria-label="Pinterest">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.25em] text-champagne font-semibold mb-5">Quick Links</h4>
+                    <ul class="space-y-3 text-xs text-beige/75">
+                        <li><a href="#home" class="hover:text-champagne transition-colors">Home</a></li>
+                        <li><a href="#collections" class="hover:text-champagne transition-colors">Shop by Collection</a></li>
+                        <li><a href="#products" onclick="filterByCategory('New Arrivals')" class="hover:text-champagne transition-colors">New Arrivals 2026</a></li>
+                        <li><a href="#about" class="hover:text-champagne transition-colors">Our Brand Story</a></li>
+                        <li><a href="#contact" class="hover:text-champagne transition-colors">Contact Concierge</a></li>
+                    </ul>
+                </div>
+
+                <!-- Collections -->
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.25em] text-champagne font-semibold mb-5">Collections</h4>
+                    <ul class="space-y-3 text-xs text-beige/75">
+                        <li><a href="#products" onclick="filterByCategory('Classic Black Abayas')" class="hover:text-champagne transition-colors">Classic Black Abayas</a></li>
+                        <li><a href="#products" onclick="filterByCategory('Luxury Embroidered Abayas')" class="hover:text-champagne transition-colors">Luxury Embroidered Abayas</a></li>
+                        <li><a href="#products" onclick="filterByCategory('Open Front Abayas')" class="hover:text-champagne transition-colors">Open Front Abayas</a></li>
+                        <li><a href="#products" onclick="filterByCategory('Everyday Abayas')" class="hover:text-champagne transition-colors">Everyday Abayas</a></li>
+                        <li><a href="#products" onclick="filterByCategory('Premium Occasion Wear')" class="hover:text-champagne transition-colors">Premium Occasion Wear</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Support -->
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.25em] text-champagne font-semibold mb-5">Customer Support</h4>
+                    <ul class="space-y-3 text-xs text-beige/75">
+                        <li><button onclick="openSizeGuide()" class="hover:text-champagne transition-colors text-left">Abaya Size Guide (S - XL)</button></li>
+                        <li><button onclick="openCheckoutModal()" class="hover:text-champagne transition-colors text-left">Cash on Delivery Policy</button></li>
+                        <li><a href="#contact" class="hover:text-champagne transition-colors">7-Day Easy Exchange</a></li>
+                        <li><a href="#contact" class="hover:text-champagne transition-colors">Fabric & Care Instructions</a></li>
+                        <li class="pt-2 text-champagneLight"><i class="fa-solid fa-truck-fast mr-2"></i>Nationwide Delivery in Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-beige/50 gap-4">
+                <p>&copy; 2026 NOORÉ ABAYA Pakistan. All Rights Reserved. Elegance in Every Thread.</p>
+                <p>Front-End Luxury E-Commerce Experience • Cash on Delivery Enabled</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- 5. PRODUCT DETAILS MODAL                   -->
+    <!-- ========================================== -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-obsidian/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-ivory rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl border border-champagne/30 relative animate-fade-in">
+            <!-- Close Button -->
+            <button onclick="closeProductModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-ivory/90 text-obsidian hover:bg-obsidian hover:text-champagne flex items-center justify-center shadow-md transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Larger Image -->
+                <div class="bg-beige h-96 md:h-full relative">
+                    <img id="modal-img" src="" alt="Abaya Detail" class="w-full h-full object-cover object-top">
+                    <span id="modal-badge" class="absolute top-4 left-4 bg-obsidian text-champagne text-[10px] uppercase tracking-[0.2em] px-3 py-1.5 rounded-sm"></span>
+                </div>
+
+                <!-- Product Details Content -->
+                <div class="p-6 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span id="modal-category" class="text-champagne text-xs uppercase tracking-[0.25em] font-semibold"></span>
+                        <h3 id="modal-title" class="font-serif text-3xl sm:text-4xl text-obsidian mt-1 mb-2"></h3>
+                        <p id="modal-price" class="text-xl font-semibold text-obsidian mb-5"></p>
+                        
+                        <p id="modal-desc" class="text-taupe text-sm leading-relaxed font-light mb-6"></p>
+
+                        <!-- Color Display -->
+                        <div class="mb-5">
+                            <span class="block text-xs uppercase tracking-wider text-obsidian font-semibold mb-2">Color Shade: <span id="modal-selected-color" class="text-champagne font-normal"></span></span>
+                            <div id="modal-colors" class="flex space-x-2.5"></div>
+                        </div>
+
+                        <!-- Size Selection -->
+                        <div class="mb-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs uppercase tracking-wider text-obsidian font-semibold">Select Size</span>
+                                <button onclick="openSizeGuide()" class="text-xs text-champagne underline">Size Guide</button>
+                            </div>
+                            <div id="modal-sizes" class="flex space-x-3">
+                                <!-- Size buttons injected via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Quantity Selector -->
+                        <div class="mb-8">
+                            <span class="block text-xs uppercase tracking-wider text-obsidian font-semibold mb-2">Quantity</span>
+                            <div class="inline-flex items-center border border-champagne/40 rounded-sm bg-white">
+                                <button onclick="updateModalQty(-1)" class="px-4 py-2 text-obsidian hover:bg-beige transition-colors">-</button>
+                                <span id="modal-qty" class="px-5 py-2 text-sm font-medium">1</span>
+                                <button onclick="updateModalQty(1)" class="px-4 py-2 text-obsidian hover:bg-beige transition-colors">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modal Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button id="modal-add-cart-btn" class="flex-1 bg-obsidian text-ivory hover:bg-charcoal text-xs uppercase tracking-[0.2em] font-semibold py-4 px-6 rounded-sm transition-colors">
+                            Add to Cart
+                        </button>
+                        <button id="modal-buy-now-btn" class="flex-1 gold-gradient text-obsidian text-xs uppercase tracking-[0.2em] font-semibold py-4 px-6 rounded-sm shadow-gold hover:opacity-95 transition-opacity">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 6. SHOPPING CART DRAWER                    -->
+    <!-- ========================================== -->
+    <div id="cart-overlay" class="fixed inset-0 z-50 hidden bg-obsidian/70 backdrop-blur-xs transition-opacity">
+        <div id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-ivory shadow-2xl flex flex-col justify-between transform transition-transform duration-300 translate-x-full">
+            
+            <!-- Cart Header -->
+            <div class="p-6 border-b border-beige flex items-center justify-between bg-obsidian text-ivory">
+                <div>
+                    <h3 class="font-serif text-2xl tracking-wide">Your Shopping Bag</h3>
+                    <p class="text-[11px] text-champagne tracking-widest uppercase"><span id="drawer-cart-count">0</span> Items Selected</p>
+                </div>
+                <button id="close-cart-btn" class="text-ivory hover:text-champagne p-2">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Cart Items List -->
+            <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-5">
+                <!-- Cart Items Injected Dynamically -->
+            </div>
+
+            <!-- Cart Footer & Totals -->
+            <div id="cart-footer" class="p-6 bg-beige/80 border-t border-champagne/30">
+                <div class="space-y-2 mb-5 text-sm">
+                    <div class="flex justify-between text-taupe">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal" class="font-medium text-obsidian">PKR 0</span>
+                    </div>
+                    <div class="flex justify-between text-taupe">
+                        <span>Standard Delivery</span>
+                        <span id="cart-shipping" class="font-medium text-obsidian">PKR 350</span>
+                    </div>
+                    <div class="flex justify-between text-base font-semibold text-obsidian pt-3 border-t border-champagne/20">
+                        <span>Estimated Total</span>
+                        <span id="cart-total" class="text-champagne text-lg">PKR 0</span>
+                    </div>
+                </div>
+
+                <button onclick="proceedToCheckout()" class="w-full gold-gradient text-obsidian font-semibold text-xs uppercase tracking-[0.22em] py-4 rounded-sm shadow-gold hover:opacity-95 transition-opacity">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 7. CHECKOUT & ORDER CONFIRMATION MODAL     -->
+    <!-- ========================================== -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-obsidian/85 backdrop-blur-sm p-4 sm:p-6">
+        <div class="max-w-5xl mx-auto bg-ivory rounded-2xl shadow-2xl border border-champagne/30 overflow-hidden my-6 animate-fade-in">
+            
+            <!-- Checkout Top Bar -->
+            <div class="bg-obsidian text-ivory px-6 sm:px-10 py-5 flex items-center justify-between border-b border-champagne/30">
+                <div>
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-champagne block">Secure Order Placement</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl">NOORÉ ABAYA Checkout</h2>
+                </div>
+                <button onclick="closeCheckoutModal()" class="text-ivory hover:text-champagne p-2">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Demo Notice Banner -->
+            <div class="bg-champagne/15 border-b border-champagne/30 px-6 sm:px-10 py-3 flex items-center space-x-3 text-xs text-obsidian">
+                <i class="fa-solid fa-circle-info text-champagne text-base"></i>
+                <span><strong>Front-End Demo Notice:</strong> This is an interactive front-end demonstration. Real payment gateway integration is not included; orders are simulated with Cash on Delivery (COD).</span>
+            </div>
+
+            <!-- Checkout Form & Summary View -->
+            <div id="checkout-form-view" class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Customer Shipping Form -->
+                <div class="lg:col-span-7 p-6 sm:p-10">
+                    <h3 class="font-serif text-2xl text-obsidian mb-6">Shipping Information</h3>
+                    <form id="checkout-form" class="space-y-4">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-obsidian mb-1.5">Customer Full Name *</label>
+                            <input type="text" id="cust-name" required placeholder="Enter your full name" class="w-full bg-white border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-obsidian mb-1.5">Phone Number *</label>
+                                <input type="tel" id="cust-phone" required placeholder="03XX-XXXXXXX" class="w-full bg-white border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-obsidian mb-1.5">Email Address *</label>
+                                <input type="email" id="cust-email" required placeholder="you@example.com" class="w-full bg-white border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-obsidian mb-1.5">Complete Shipping Address *</label>
+                            <textarea id="cust-address" rows="2" required placeholder="House/Apartment #, Street, Sector/Block, Area" class="w-full bg-white border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne"></textarea>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-obsidian mb-1.5">City *</label>
+                                <select id="cust-city" required class="w-full bg-white border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                                    <option value="">Select City</option>
+                                    <option value="Lahore">Lahore</option>
+                                    <option value="Karachi">Karachi</option>
+                                    <option value="Islamabad">Islamabad</option>
+                                    <option value="Rawalpindi">Rawalpindi</option>
+                                    <option value="Faisalabad">Faisalabad</option>
+                                    <option value="Multan">Multan</option>
+                                    <option value="Peshawar">Peshawar</option>
+                                    <option value="Sialkot">Sialkot</option>
+                                    <option value="Other">Other City (Pakistan)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-obsidian mb-1.5">Postal Code *</label>
+                                <input type="text" id="cust-postal" required placeholder="e.g. 54000" class="w-full bg-white border border-champagne/30 px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-champagne">
+                            </div>
+                        </div>
+
+                        <!-- Payment Method -->
+                        <div class="pt-4">
+                            <span class="block text-xs uppercase tracking-wider text-obsidian font-semibold mb-2">Payment Method</span>
+                            <label class="flex items-center justify-between p-4 border-2 border-champagne bg-beige/40 rounded-lg cursor-pointer">
+                                <div class="flex items-center space-x-3">
+                                    <input type="radio" name="payment_method" value="COD" checked class="accent-champagne w-4 h-4">
+                                    <div>
+                                        <span class="block text-sm font-semibold text-obsidian">Cash on Delivery (COD)</span>
+                                        <span class="block text-xs text-taupe">Pay in cash upon receiving your parcel at your doorstep</span>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-money-bill-wave text-champagne text-xl"></i>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="w-full mt-6 gold-gradient text-obsidian font-semibold text-xs uppercase tracking-[0.25em] py-4 rounded-sm shadow-gold hover:opacity-95 transition-opacity">
+                            Place Order
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Order Summary Sidebar -->
+                <div class="lg:col-span-5 bg-beige/70 p-6 sm:p-10 border-t lg:border-t-0 lg:border-l border-champagne/20 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl text-obsidian mb-6">Order Summary</h3>
+                        <div id="checkout-items-list" class="space-y-4 max-h-72 overflow-y-auto pr-2 mb-6">
+                            <!-- Items injected via JS -->
+                        </div>
+                    </div>
+
+                    <div class="border-t border-champagne/30 pt-5 space-y-3 text-sm">
+                        <div class="flex justify-between text-taupe">
+                            <span>Subtotal</span>
+                            <span id="checkout-subtotal" class="text-obsidian font-medium">PKR 0</span>
+                        </div>
+                        <div class="flex justify-between text-taupe">
+                            <span>Delivery Charges</span>
+                            <span id="checkout-delivery" class="text-obsidian font-medium">PKR 350</span>
+                        </div>
+                        <div class="flex justify-between text-lg font-semibold text-obsidian pt-3 border-t border-champagne/30">
+                            <span>Grand Total</span>
+                            <span id="checkout-grand-total" class="text-champagne">PKR 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Confirmation View (Hidden until order placed) -->
+            <div id="order-confirmation-view" class="hidden p-8 sm:p-14 text-center max-w-2xl mx-auto">
+                <div class="w-20 h-20 rounded-full bg-champagne/15 text-champagne flex items-center justify-center mx-auto mb-6 border border-champagne">
+                    <i class="fa-solid fa-check text-3xl"></i>
+                </div>
+                <span class="text-xs uppercase tracking-[0.3em] text-champagne font-semibold">Order Confirmed</span>
+                <h3 class="font-serif text-3xl sm:text-4xl text-obsidian mt-2 mb-3">Thank You for Your Order</h3>
+                <p class="text-taupe text-sm mb-6">
+                    Your luxury abaya selection has been received by our atelier. We will send an SMS & email confirmation shortly.
+                </p>
+
+                <div class="bg-beige/80 border border-champagne/30 rounded-xl p-6 mb-8 text-left space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-taupe">Order Reference:</span>
+                        <span id="conf-order-number" class="font-semibold text-obsidian tracking-wider"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-taupe">Customer Name:</span>
+                        <span id="conf-cust-name" class="font-medium text-obsidian"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-taupe">Shipping Destination:</span>
+                        <span id="conf-cust-city" class="font-medium text-obsidian"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-taupe">Payment Method:</span>
+                        <span class="font-medium text-obsidian">Cash on Delivery (COD)</span>
+                    </div>
+                    <div class="flex justify-between pt-2 border-t border-champagne/20">
+                        <span class="text-taupe">Grand Total Payable:</span>
+                        <span id="conf-grand-total" class="font-semibold text-champagne"></span>
+                    </div>
+                </div>
+
+                <p class="text-[11px] text-taupe italic mb-6">
+                    Note: This is a front-end demo confirmation. No real transaction or shipment has been initiated.
+                </p>
+
+                <button onclick="finishOrderAndReset()" class="bg-obsidian text-ivory hover:bg-champagne hover:text-obsidian text-xs uppercase tracking-[0.22em] px-8 py-4 rounded-sm transition-colors">
+                    Continue Shopping
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Size Guide Modal -->
+    <div id="size-guide-modal" class="fixed inset-0 z-50 hidden bg-obsidian/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-ivory rounded-xl max-w-lg w-full p-6 sm:p-8 border border-champagne/30 relative">
+            <button onclick="closeSizeGuide()" class="absolute top-4 right-4 text-obsidian hover:text-champagne">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-champagne text-xs uppercase tracking-[0.25em]">Tailoring Chart</span>
+            <h3 class="font-serif text-2xl text-obsidian mt-1 mb-4">NOORÉ ABAYA Size Guide</h3>
+            <table class="w-full text-left text-xs border-collapse">
+                <thead>
+                    <tr class="bg-obsidian text-ivory">
+                        <th class="p-3">Size</th>
+                        <th class="p-3">Length (Inches)</th>
+                        <th class="p-3">Chest (Inches)</th>
+                        <th class="p-3">Sleeve (Inches)</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-beige bg-white">
+                    <tr><td class="p-3 font-semibold">S</td><td class="p-3">52"</td><td class="p-3">20"</td><td class="p-3">22"</td></tr>
+                    <tr><td class="p-3 font-semibold">M</td><td class="p-3">54"</td><td class="p-3">21.5"</td><td class="p-3">23"</td></tr>
+                    <tr><td class="p-3 font-semibold">L</td><td class="p-3">56"</td><td class="p-3">23"</td><td class="p-3">24"</td></tr>
+                    <tr><td class="p-3 font-semibold">XL</td><td class="p-3">58"</td><td class="p-3">25"</td><td class="p-3">24.5"</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 hidden bg-obsidian text-ivory border border-champagne px-5 py-3.5 rounded-lg shadow-2xl flex items-center space-x-3 text-xs tracking-wider">
+        <i class="fa-solid fa-sparkles text-champagne"></i>
+        <span id="toast-message">Item added to your bag</span>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT APPLICATION LOGIC               -->
+    <!-- ========================================== -->
+    <script>
+        // 1. LUXURY PAKISTANI ABAYA PRODUCT CATALOG (Authentic Hijab/Abaya Fashion Photography)
+        const products = [
+            {
+                id: 1,
+                name: "Noor Classic Black Abaya",
+                price: 7850,
+                category: "Classic Black Abayas",
+                badge: "Bestseller",
+                image: "https://images.pexels.com/photos/6968273/pexels-photo-6968273.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Jet Obsidian", hex: "#0F0F0F" },
+                    { name: "Midnight Charcoal", hex: "#2C2C2C" }
+                ],
+                description: "Crafted from ultra-soft, breathable Korean Nida fabric, the Noor Classic Black Abaya features a fluid A-line silhouette, concealed front buttons, and a matching chiffon hijab for effortless daily grace."
+            },
+            {
+                id: 2,
+                name: "Royal Pearl Abaya",
+                price: 12500,
+                category: "Luxury Embroidered Abayas",
+                badge: "Couture Edit",
+                image: "https://images.pexels.com/photos/7249181/pexels-photo-7249181.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Onyx & Pearl", hex: "#141414" },
+                    { name: "Champagne Mist", hex: "#D6C5A9" }
+                ],
+                description: "Adorned with hand-sewn freshwater-style pearls along the bishop sleeves and lapel, the Royal Pearl Abaya brings understated regal opulence to Eid gatherings and formal soirées."
+            },
+            {
+                id: 3,
+                name: "Moonlight Embroidered Abaya",
+                price: 14200,
+                category: "Luxury Embroidered Abayas",
+                badge: "New Arrival",
+                image: "https://images.pexels.com/photos/7249190/pexels-photo-7249190.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Noir Silver", hex: "#1B1D21" },
+                    { name: "Warm Sand", hex: "#C8B8A2" }
+                ],
+                description: "Featuring delicate metallic threadwork inspired by moonlit gardens, this heirloom piece is tailored in lustrous Nada silk with structured cuffs and a graceful flare."
+            },
+            {
+                id: 4,
+                name: "Zara Luxury Open Abaya",
+                price: 10800,
+                category: "Open Front Abayas",
+                badge: "Trending",
+                image: "https://images.pexels.com/photos/6968295/pexels-photo-6968295.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Desert Taupe", hex: "#9E8E7E" },
+                    { name: "Espresso Noir", hex: "#2A211D" }
+                ],
+                description: "Designed for versatile layering, the Zara Luxury Open Abaya boasts pleated drape panels, a detachable waist belt, and piped satin edging for contemporary modest elegance."
+            },
+            {
+                id: 5,
+                name: "Midnight Elegance Abaya",
+                price: 11500,
+                category: "Premium Occasion Wear",
+                badge: "Limited",
+                image: "https://images.pexels.com/photos/7249194/pexels-photo-7249194.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Deep Midnight", hex: "#111622" },
+                    { name: "Obsidian Black", hex: "#0F0F0F" }
+                ],
+                description: "A dramatic evening silhouette sculpted from double-layered georgette crepe with subtle crystal-cut tonal beads cascading down the kimono sleeves."
+            },
+            {
+                id: 6,
+                name: "Golden Grace Abaya",
+                price: 15900,
+                category: "Premium Occasion Wear",
+                badge: "Signature",
+                image: "https://images.pexels.com/photos/7249210/pexels-photo-7249210.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Champagne Gold", hex: "#C5A059" },
+                    { name: "Black & Gold", hex: "#181612" }
+                ],
+                description: "Our signature festive masterpiece featuring antique champagne-gold tilla embroidery on pure matte crepe, complete with an organza-trimmed matching shawl."
+            },
+            {
+                id: 7,
+                name: "Signature Premium Abaya",
+                price: 9200,
+                category: "Everyday Abayas",
+                badge: "Essential",
+                image: "https://images.pexels.com/photos/6311613/pexels-photo-6311613.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Mocha Beige", hex: "#B5A391" },
+                    { name: "Classic Black", hex: "#0F0F0F" }
+                ],
+                description: "Engineered for all-day comfort without compromising luxury. Wrinkle-resistant Zoom Nida fabric with deep side pockets and refined minimal stitch detailing."
+            },
+            {
+                id: 8,
+                name: "Ivory Dream Abaya",
+                price: 13400,
+                category: "New Arrivals",
+                badge: "New Arrival",
+                image: "https://images.pexels.com/photos/7249184/pexels-photo-7249184.jpeg?auto=compress&cs=tinysrgb&w=800",
+                sizes: ["S", "M", "L", "XL"],
+                colors: [
+                    { name: "Pearl Ivory", hex: "#F5F1E8" },
+                    { name: "Soft Alabaster", hex: "#E6DFD3" }
+                ],
+                description: "Ethereal and luminous, the Ivory Dream Abaya is fully lined in breathable cotton-silk with delicate lace-appliqué cuffs—ideal for Nikkah ceremonies and daytime luncheons."
+            }
+        ];
+
+        // 2. STATE MANAGEMENT (with localStorage persistence)
+        let cart = JSON.parse(localStorage.getItem('noore_cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('noore_wishlist')) || [];
+        let currentCategory = 'All';
+        let currentSearchQuery = '';
+        let activeModalProduct = null;
+        let selectedModalSize = 'M';
+        let selectedModalColor = '';
+        let modalQuantity = 1;
+
+        // Helper: Format Currency in PKR
+        function formatPKR(amount) {
+            return 'PKR ' + amount.toLocaleString('en-PK');
+        }
+
+        // Helper: Save to localStorage
+        function saveState() {
+            localStorage.setItem('noore_cart', JSON.stringify(cart));
+            localStorage.setItem('noore_wishlist', JSON.stringify(wishlist));
+            updateHeaderCounters();
+        }
+
+        // 3. RENDER PRODUCTS GRID
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            const emptyState = document.getElementById('no-products-found');
+            const statusBar = document.getElementById('filter-status-bar');
+            const statusText = document.getElementById('filter-status-text');
+
+            let filtered = products.filter(p => {
+                const matchesCat = currentCategory === 'All' || 
+                                   p.category === currentCategory || 
+                                   (currentCategory === 'New Arrivals' && (p.badge === 'New Arrival' || p.category === 'New Arrivals'));
+                const matchesSearch = p.name.toLowerCase().includes(currentSearchQuery.toLowerCase()) ||
+                                      p.category.toLowerCase().includes(currentSearchQuery.toLowerCase()) ||
+                                      p.description.toLowerCase().includes(currentSearchQuery.toLowerCase());
+                return matchesCat && matchesSearch;
+            });
+
+            if (currentCategory !== 'All' || currentSearchQuery !== '') {
+                statusBar.classList.remove('hidden');
+                statusText.innerHTML = `Showing <strong>${filtered.length}</strong> creations ${currentCategory !== 'All' ? `in <span class="text-champagne font-semibold">${currentCategory}</span>` : ''} ${currentSearchQuery ? `matching "<em>${currentSearchQuery}</em>"` : ''}`;
+            } else {
+                statusBar.classList.add('hidden');
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(product => {
+                const isWishlisted = wishlist.includes(product.id);
+                const colorDots = product.colors.map(c => 
+                    `<span title="${c.name}" class="w-3.5 h-3.5 rounded-full border border-champagne/50 inline-block" style="background-color: ${c.hex}"></span>`
+                ).join('');
+
+                return `
+                <div class="product-card group bg-ivory rounded-xl overflow-hidden shadow-luxury border border-champagne/15 flex flex-col justify-between transition-all duration-300 hover:shadow-xl">
+                    <!-- Product Image Container -->
+                    <div class="relative aspect-[3/4] overflow-hidden bg-beige cursor-pointer" onclick="openProductModal(${product.id})">
+                        <img src="${product.image}" alt="${product.name}" class="product-card-img w-full h-full object-cover object-top">
+                        
+                        <!-- Badge -->
+                        <span class="absolute top-3.5 left-3.5 bg-obsidian/90 text-champagne text-[10px] uppercase tracking-[0.18em] px-3 py-1 rounded-sm backdrop-blur-xs">
+                            ${product.badge}
+                        </span>
+
+                        <!-- Wishlist Heart Icon -->
+                        <button onclick="event.stopPropagation(); toggleWishlist(${product.id})" 
+                                aria-label="Add to Wishlist"
+                                class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-ivory/90 hover:bg-obsidian text-obsidian hover:text-champagne flex items-center justify-center shadow-sm transition-colors">
+                            <i class="${isWishlisted ? 'fa-solid text-champagne' : 'fa-regular'} fa-heart text-sm"></i>
+                        </button>
+
+                        <!-- Quick View Hover Bar -->
+                        <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-obsidian/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex justify-center">
+                            <span class="text-[11px] uppercase tracking-[0.2em] text-ivory font-medium">
+                                <i class="fa-regular fa-eye mr-1.5 text-champagne"></i> View Details
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1.5">
+                                <span class="text-[10px] uppercase tracking-widest text-taupe">${product.category}</span>
+                                <div class="flex space-x-1.5">${colorDots}</div>
+                            </div>
+
+                            <h3 onclick="openProductModal(${product.id})" class="font-serif text-xl text-obsidian hover:text-champagne cursor-pointer transition-colors mb-1">
+                                ${product.name}
+                            </h3>
+
+                            <p class="text-sm font-semibold text-obsidian mb-3">${formatPKR(product.price)}</p>
+
+                            <!-- Size Pills -->
+                            <div class="flex items-center space-x-1.5 mb-4">
+                                <span class="text-[10px] uppercase text-taupe mr-1">Sizes:</span>
+                                ${product.sizes.map(s => `<span class="text-[10px] border border-beige bg-beige/50 px-2 py-0.5 rounded-xs text-obsidian">${s}</span>`).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="grid grid-cols-2 gap-2 pt-2 border-t border-beige">
+                            <button onclick="quickAddToCart(${product.id})" 
+                                    class="border border-obsidian text-obsidian hover:bg-obsidian hover:text-ivory text-[10px] uppercase tracking-[0.15em] font-semibold py-2.5 px-2 rounded-sm transition-colors">
+                                Add to Cart
+                            </button>
+                            <button onclick="quickBuyNow(${product.id})" 
+                                    class="gold-gradient text-obsidian text-[10px] uppercase tracking-[0.15em] font-semibold py-2.5 px-2 rounded-sm hover:opacity-90 transition-opacity">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        // 4. FILTERING & SEARCH FUNCTIONALITY
+        function filterByCategory(category) {
+            currentCategory = category;
+            
+            document.querySelectorAll('.filter-pill').forEach(btn => {
+                if (btn.textContent.trim().toLowerCase().includes(category.toLowerCase().split(' ')[0]) || 
+                   (category === 'All' && btn.textContent.trim() === 'All')) {
+                    btn.classList.remove('bg-ivory', 'text-obsidian');
+                    btn.classList.add('bg-obsidian', 'text-ivory');
+                } else {
+                    btn.classList.add('bg-ivory', 'text-obsidian');
+                    btn.classList.remove('bg-obsidian', 'text-ivory');
+                }
+            });
+
+            renderProducts();
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetFilters() {
+            currentCategory = 'All';
+            currentSearchQuery = '';
+            document.getElementById('search-input').value = '';
+            document.getElementById('clear-search-btn').classList.add('hidden');
+            filterByCategory('All');
+        }
+
+        // Search Bar Listeners
+        const searchToggleBtn = document.getElementById('search-toggle-btn');
+        const searchBarContainer = document.getElementById('search-bar-container');
+        const searchInput = document.getElementById('search-input');
+        const closeSearchBtn = document.getElementById('close-search-btn');
+        const clearSearchBtn = document.getElementById('clear-search-btn');
+
+        searchToggleBtn.addEventListener('click', () => {
+            searchBarContainer.classList.toggle('hidden');
+            if (!searchBarContainer.classList.contains('hidden')) {
+                searchInput.focus();
+            }
+        });
+
+        closeSearchBtn.addEventListener('click', () => {
+            searchBarContainer.classList.add('hidden');
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            currentSearchQuery = e.target.value.trim();
+            if (currentSearchQuery.length > 0) {
+                clearSearchBtn.classList.remove('hidden');
+            } else {
+                clearSearchBtn.classList.add('hidden');
+            }
+            renderProducts();
+            if (window.scrollY < document.getElementById('products').offsetTop - 200) {
+                document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+
+        clearSearchBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            currentSearchQuery = '';
+            clearSearchBtn.classList.add('hidden');
+            renderProducts();
+        });
+
+        // 5. WISHLIST TOGGLE
+        function toggleWishlist(productId) {
+            const index = wishlist.indexOf(productId);
+            const product = products.find(p => p.id === productId);
+            if (index === -1) {
+                wishlist.push(productId);
+                showToast(`Added "${product.name}" to your Wishlist`);
+            } else {
+                wishlist.splice(index, 1);
+                showToast(`Removed "${product.name}" from Wishlist`);
+            }
+            saveState();
+            renderProducts();
+        }
+
+        document.getElementById('wishlist-view-btn').addEventListener('click', () => {
+            if (wishlist.length === 0) {
+                showToast('Your wishlist is currently empty. Tap the heart icon on any abaya!');
+            } else {
+                const names = wishlist.map(id => products.find(p => p.id === id)?.name).filter(Boolean).join(', ');
+                showToast(`Saved in Wishlist (${wishlist.length}): ${names}`);
+            }
+        });
+
+        // 6. PRODUCT DETAILS MODAL
+        function openProductModal(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            activeModalProduct = product;
+            selectedModalSize = 'M';
+            selectedModalColor = product.colors[0].name;
+            modalQuantity = 1;
+
+            document.getElementById('modal-img').src = product.image;
+            document.getElementById('modal-badge').textContent = product.badge;
+            document.getElementById('modal-category').textContent = product.category;
+            document.getElementById('modal-title').textContent = product.name;
+            document.getElementById('modal-price').textContent = formatPKR(product.price);
+            document.getElementById('modal-desc').textContent = product.description;
+            document.getElementById('modal-qty').textContent = modalQuantity;
+            document.getElementById('modal-selected-color').textContent = selectedModalColor;
+
+            // Render Color Swatches
+            const colorsContainer = document.getElementById('modal-colors');
+            colorsContainer.innerHTML = product.colors.map((c, idx) => `
+                <button onclick="selectModalColor('${c.name}', this)" 
+                        class="color-swatch-btn w-7 h-7 rounded-full border-2 ${idx === 0 ? 'border-champagne scale-110' : 'border-transparent'} p-0.5 transition-all"
+                        title="${c.name}">
+                    <span class="block w-full h-full rounded-full" style="background-color: ${c.hex}"></span>
+                </button>
+            `).join('');
+
+            // Render Size Options
+            renderModalSizes();
+
+            // Bind Modal Buttons
+            document.getElementById('modal-add-cart-btn').onclick = () => {
+                addItemToCart(activeModalProduct, selectedModalSize, selectedModalColor, modalQuantity);
+                closeProductModal();
+                openCartDrawer();
+            };
+
+            document.getElementById('modal-buy-now-btn').onclick = () => {
+                addItemToCart(activeModalProduct, selectedModalSize, selectedModalColor, modalQuantity);
+                closeProductModal();
+                openCheckoutModal();
+            };
+
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-modal').classList.add('hidden');
+        }
+
+        function selectModalColor(colorName, btnEl) {
+            selectedModalColor = colorName;
+            document.getElementById('modal-selected-color').textContent = colorName;
+            document.querySelectorAll('.color-swatch-btn').forEach(b => {
+                b.classList.remove('border-champagne', 'scale-110');
+                b.classList.add('border-transparent');
+            });
+            btnEl.classList.add('border-champagne', 'scale-110');
+            btnEl.classList.remove('border-transparent');
+        }
+
+        function renderModalSizes() {
+            const sizesContainer = document.getElementById('modal-sizes');
+            sizesContainer.innerHTML = activeModalProduct.sizes.map(size => `
+                <button onclick="selectModalSize('${size}')" 
+                        class="w-11 h-11 rounded-sm text-xs font-semibold border transition-all ${selectedModalSize === size ? 'bg-obsidian text-champagne border-obsidian' : 'bg-white text-obsidian border-champagne/40 hover:border-obsidian'}">
+                    ${size}
+                </button>
+            `).join('');
+        }
+
+        function selectModalSize(size) {
+            selectedModalSize = size;
+            renderModalSizes();
+        }
+
+        function updateModalQty(delta) {
+            modalQuantity = Math.max(1, modalQuantity + delta);
+            document.getElementById('modal-qty').textContent = modalQuantity;
+        }
+
+        // 7. SHOPPING CART LOGIC
+        function quickAddToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            addItemToCart(product, 'M', product.colors[0].name, 1);
+        }
+
+        function quickBuyNow(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            addItemToCart(product, 'M', product.colors[0].name, 1);
+            openCheckoutModal();
+        }
+
+        function addItemToCart(product, size, color, quantity) {
+            const existingIndex = cart.findIndex(item => item.id === product.id && item.size === size && item.color === color);
+            if (existingIndex > -1) {
+                cart[existingIndex].quantity += quantity;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                    size: size,
+                    color: color,
+                    quantity: quantity
+                });
+            }
+            saveState();
+            renderCart();
+            showToast(`Added "${product.name}" (Size ${size}) to your bag`);
+        }
+
+        function updateCartItemQty(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            saveState();
+            renderCart();
+        }
+
+        function removeCartItem(index) {
+            cart.splice(index, 1);
+            saveState();
+            renderCart();
+        }
+
+        function calculateCartTotals() {
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const shipping = subtotal === 0 ? 0 : (subtotal >= 15000 ? 0 : 350);
+            const total = subtotal + shipping;
+            return { subtotal, shipping, total };
+        }
+
+        function updateHeaderCounters() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cart-count').textContent = totalItems;
+            document.getElementById('drawer-cart-count').textContent = totalItems;
+            document.getElementById('wishlist-count').textContent = wishlist.length;
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+            updateHeaderCounters();
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16">
+                        <i class="fa-solid fa-bag-shopping text-4xl text-champagne/50 mb-4"></i>
+                        <h4 class="font-serif text-2xl text-obsidian mb-2">Your Bag is Empty</h4>
+                        <p class="text-xs text-taupe mb-6">Explore our signature abayas to begin curating your wardrobe.</p>
+                        <button onclick="closeCartDrawer()" class="bg-obsidian text-ivory text-xs uppercase tracking-widest px-6 py-3 rounded-sm hover:bg-champagne transition-colors">
+                            Discover Creations
+                        </button>
+                    </div>
+                `;
+                footer.classList.add('hidden');
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="flex gap-4 bg-white p-3.5 rounded-xl border border-champagne/20 shadow-xs">
+                    <img src="${item.image}" alt="${item.name}" class="w-20 h-24 object-cover object-top rounded-lg bg-beige flex-shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start">
+                                <h4 class="font-serif text-base text-obsidian font-semibold leading-snug">${item.name}</h4>
+                                <button onclick="removeCartItem(${idx})" class="text-taupe hover:text-red-600 text-xs p-1" title="Remove Item">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </div>
+                            <p class="text-[11px] text-taupe mt-0.5">Size: <strong class="text-obsidian">${item.size}</strong> | ${item.color}</p>
+                        </div>
+
+                        <div class="flex items-center justify-between mt-3">
+                            <div class="inline-flex items-center border border-beige rounded-sm">
+                                <button onclick="updateCartItemQty(${idx}, -1)" class="px-2.5 py-0.5 text-xs hover:bg-beige">-</button>
+                                <span class="px-3 py-0.5 text-xs font-medium">${item.quantity}</span>
+                                <button onclick="updateCartItemQty(${idx}, 1)" class="px-2.5 py-0.5 text-xs hover:bg-beige">+</button>
+                            </div>
+                            <span class="text-xs font-semibold text-obsidian">${formatPKR(item.price * item.quantity)}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            const { subtotal, shipping, total } = calculateCartTotals();
+            document.getElementById('cart-subtotal').textContent = formatPKR(subtotal);
+            document.getElementById('cart-shipping').textContent = shipping === 0 ? 'FREE (Above PKR 15,000)' : formatPKR(shipping);
+            document.getElementById('cart-total').textContent = formatPKR(total);
+        }
+
+        // Cart Drawer Controls
+        const cartOverlay = document.getElementById('cart-overlay');
+        const cartDrawer = document.getElementById('cart-drawer');
+
+        function openCartDrawer() {
+            renderCart();
+            cartOverlay.classList.remove('hidden');
+            setTimeout(() => {
+                cartDrawer.classList.remove('translate-x-full');
+            }, 10);
+        }
+
+        function closeCartDrawer() {
+            cartDrawer.classList.add('translate-x-full');
+            setTimeout(() => {
+                cartOverlay.classList.add('hidden');
+            }, 300);
+        }
+
+        document.getElementById('cart-toggle-btn').addEventListener('click', openCartDrawer);
+        document.getElementById('close-cart-btn').addEventListener('click', closeCartDrawer);
+        cartOverlay.addEventListener('click', (e) => {
+            if (e.target === cartOverlay) closeCartDrawer();
+        });
+
+        // 8. CHECKOUT FLOW & ORDER CONFIRMATION
+        function proceedToCheckout() {
+            closeCartDrawer();
+            openCheckoutModal();
+        }
+
+        function openCheckoutModal() {
+            if (cart.length === 0) {
+                showToast('Please add at least one abaya to your bag before checkout.');
+                return;
+            }
+
+            document.getElementById('checkout-form-view').classList.remove('hidden');
+            document.getElementById('order-confirmation-view').classList.add('hidden');
+
+            const summaryList = document.getElementById('checkout-items-list');
+            summaryList.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between gap-3 bg-ivory p-3 rounded-lg border border-champagne/20">
+                    <div class="flex items-center gap-3">
+                        <img src="${item.image}" alt="${item.name}" class="w-12 h-14 object-cover object-top rounded-sm">
+                        <div>
+                            <h5 class="font-serif text-sm font-semibold text-obsidian">${item.name}</h5>
+                            <p class="text-[11px] text-taupe">Size ${item.size} • Qty: ${item.quantity}</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-semibold text-obsidian">${formatPKR(item.price * item.quantity)}</span>
+                </div>
+            `).join('');
+
+            const { subtotal, shipping, total } = calculateCartTotals();
+            document.getElementById('checkout-subtotal').textContent = formatPKR(subtotal);
+            document.getElementById('checkout-delivery').textContent = shipping === 0 ? 'FREE' : formatPKR(shipping);
+            document.getElementById('checkout-grand-total').textContent = formatPKR(total);
+
+            document.getElementById('checkout-modal').classList.remove('hidden');
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkout-modal').classList.add('hidden');
+        }
+
+        document.getElementById('checkout-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const email = document.getElementById('cust-email').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
+            const city = document.getElementById('cust-city').value;
+            const postal = document.getElementById('cust-postal').value.trim();
+
+            if (!name || !phone || !email || !address || !city || !postal) {
+                showToast('Please complete all required shipping fields.');
+                return;
+            }
+
+            const { total } = calculateCartTotals();
+            const randomOrderNum = 'NA-' + Math.floor(100000 + Math.random() * 900000);
+
+            document.getElementById('conf-order-number').textContent = randomOrderNum;
+            document.getElementById('conf-cust-name').textContent = name;
+            document.getElementById('conf-cust-city').textContent = `${address}, ${city} (${postal})`;
+            document.getElementById('conf-grand-total').textContent = formatPKR(total);
+
+            document.getElementById('checkout-form-view').classList.add('hidden');
+            document.getElementById('order-confirmation-view').classList.remove('hidden');
+
+            cart = [];
+            saveState();
+            renderCart();
+        });
+
+        function finishOrderAndReset() {
+            document.getElementById('checkout-form').reset();
+            closeCheckoutModal();
+        }
+
+        // 9. NEWSLETTER & CONTACT FORMS
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const emailInput = document.getElementById('newsletter-email');
+            if (emailInput.value.trim()) {
+                document.getElementById('newsletter-message').classList.remove('hidden');
+                emailInput.value = '';
+                showToast('Subscribed to NOORÉ ABAYA Private Access');
+            }
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('contact-success').classList.remove('hidden');
+            this.reset();
+            showToast('Inquiry sent to NOORÉ ABAYA Concierge');
+        });
+
+        // 10. MOBILE MENU, SIZE GUIDE & TOAST HELPERS
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        function openSizeGuide() {
+            document.getElementById('size-guide-modal').classList.remove('hidden');
+        }
+
+        function closeSizeGuide() {
+            document.getElementById('size-guide-modal').classList.add('hidden');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        // Initialize Store on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            renderCart();
+            updateHeaderCounters();
+        });
+    </script>
+</body>
+</html>
